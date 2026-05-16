@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelio</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body >
+
+    <div class="jscss">
+        <h1 class="travel black"> 𝒯𝓇𝒶𝓋ℯ𝓁 <span class="io">𝒾ℴ</span></h2> </h1>
+        <h1 class="blacktwo"> 𝒯𝓊𝓇𝓃  your 𝓅𝓁𝒶𝓃𝓈 𝒾𝓃𝓉𝑜 𝓅𝓁𝒶𝒸𝑒𝓈.</h1>
+        <p class="line">where unforgettable journey start!</p>
+    </div>
+
+    <script>
+        var destination = prompt("Please enter your location:");
+        var budget = +prompt("Please enter your budget:");
+
+
+        if (destination === "quetta" && budget >= 8000) {
+            console.log("You can take our Quetta package");
+            alert("You can take our Quetta package");
+        }
+        else if (
+            destination === "quetta " && budget < 8000
+        ) {
+            console.log("Sorry, your budget is insufficient for any of our package including the Quetta package.");
+            alert("Sorry, your budget is insufficient for any of our package including the Quetta package.");
+
+        }
+        else if (destination === "islamabad" && budget >= 10000) {
+            console.log("You can take our Islamabad package");
+            alert("You can take our Islamabad package");
+        }
+        else if (destination === "islamabad" && budget >= 8000 && budget < 10000) {
+            console.log("Sorry, your budget is insufficient for the Islamabad package. but don't worry, you can take our Quetta package ");
+            alert("Sorry, your budget is insufficient for the Islamabad package. but don't worry, you can  take our Quetta package ");
+        }
+        else if (destination === "pishawar" && budget >= 12000) {
+            console.log("You can take our Pishawar package");
+            alert("You can take our Pishawar package");
+        } 
+         else if (destination === "pishawar" &&budget <= 12000 && budget >= 10000) {
+            console.log("Sorry, your budget is insufficient for the Pishawar package. but don't worry, you can take our packages like Quetta and Islamabad package");
+            alert("Sorry, your budget is insufficient for the Pishawar package. but don't worry, you can  take our Quetta package or Islamabad package");
+        }
+        else if(destination==="pishawar" && budget >8000 && budget <= 10000){
+            console.log("Sorry, your budget is insufficient for the Pishawar package. but don't worry, you can take our Quetta and Islamabad package");
+            alert("Sorry, your budget is insufficient for the Pishawar package. but don't worry, you can  take our Quetta and Islamabad package");
+        }
+        else if(destination === "karachi" && budget >= 14000)
+        {
+            alert("You can take our Karachi package");
+            console.log("You can take our Karachi package");
+        }
+        else if(destination === "karachi" && budget >= 12000 && budget <= 14000)
+        {
+            console.log("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta, Islamabad and Pishawar package");
+            alert("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta, Islamabad and Pishawar package");
+        }
+        else if (
+            destination === "karachi" && budget >=10000 && budget <= 12000
+        )
+        {
+            console.log("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta, Islamabad and  package");
+            alert("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta, Islamabad and  package");
+        }
+        else if (destination === "karachi" && budget >=8000 && budget <= 10000)
+        {
+            console.log("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta and Islamabad package");
+            alert("Sorry, your budget is insufficient for the Karachi package. but don't worry, you can take our packages like Quetta and Islamabad package");
+        }
+        else {
+            console.log("Sorry, we do not have any packages available for your location or your budget is insufficient for all our packages. please try again with another plan 😊.");
+            alert("Sorry, we do not have any packages available for your location or your budget is insufficient for all our packages. please try again with another plan 😊.");
+        }
+
+    </script>
+
+
+</body>
+
+</html>
